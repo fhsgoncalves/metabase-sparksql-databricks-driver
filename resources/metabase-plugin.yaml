@@ -35,5 +35,7 @@ driver:
 init:
   - step: load-namespace
     namespace: metabase.driver.sparksql-databricks
+  - step: load-namespace
+    namespace: metabase.driver.sparksql_databricks.connection_spec
   - step: register-jdbc-driver
     class: metabase.driver.FixedSparkDriver
